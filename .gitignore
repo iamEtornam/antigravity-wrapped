@@ -1,0 +1,5 @@
+.DS_Store
+*.html
+*.json
+!assets/template.html
+out/
